@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #fff9f2;
+  color: #320413;
+  overflow-x: hidden;
+}
+
+.royal-gradient {
+  background: linear-gradient(135deg, #47081c 0%, #6b0f2b 55%, #8a193b 100%);
+}
+
+.gold-shimmer {
+  background: linear-gradient(120deg, #b8872c 0%, #e6c77a 50%, #c99a3b 100%);
+}
+
+.gold-text {
+  background: linear-gradient(120deg, #a6761f 0%, #d9ae52 50%, #b58429 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.ornament-line {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(201, 154, 59, 0) 0%,
+    rgba(201, 154, 59, 0.85) 50%,
+    rgba(201, 154, 59, 0) 100%
+  );
+}
